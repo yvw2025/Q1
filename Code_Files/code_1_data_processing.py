@@ -1073,8 +1073,8 @@ x_axis = diagnostic_df.index
 # Subfigure a: Highway entry points
 # ------------------------------------------------------------------------------
 ax1.plot(x_axis, diagnostic_df['ent_pts'], color = '#2b5c8f', linewidth = 1.0,
-         marker = 'o', markersize = 1.5, label = r'Entry point ($ent\_pts$)')
-ax1.set_title('(a) Highway entry points', loc = 'left', fontweight = 'bold')
+         marker = 'o', markersize = 1.5, label = r'Entrance point ($ent\_pts$)')
+ax1.set_title('(a) Highway entrance points', loc = 'left', fontweight = 'bold')
 ax1.set_ylabel('Count', fontsize = 8)
 ax1.set_ylim(0, max(diagnostic_df['ent_pts'].max() * 1.25, 1))
 ax1.grid(True, linestyle = ':', alpha = 0.4)
